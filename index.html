@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Shazwanie binti Mohd Tajudin">
+<meta name="description" content="Personal website of Shazwanie binti Mohd Tajudin - Home">
+<title>Home | Shazwanie binti Mohd Tajudin</title>
+<link rel="stylesheet" href="css/style.css">
+<style>
+/* Tema pink + baby blue untuk page Home */
+body{background:linear-gradient(135deg,#ffd9e8,#cfe8ff,#ffe0ef,#d6ecff,#ffd9e8);background-size:400% 400%;animation:softbg 15s ease infinite}
+@keyframes softbg{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+header{background:linear-gradient(135deg,#f48fb1,#8ec5f5)}
+nav{background:#c2578a}
+nav a:hover,nav a.active{background:#5a9fd4}
+main{background:transparent;box-shadow:none;padding:10px 20px}
+footer{color:#6b4a63}
+
+/* hero */
+.hero{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:30px;
+background:rgba(255,255,255,.75);border-radius:22px;padding:34px;box-shadow:0 6px 22px rgba(194,87,138,.2);
+animation:rise .9s ease both}
+.hero img{width:190px;height:190px;object-fit:cover;border-radius:50%;border:6px solid #fff;box-shadow:0 0 0 5px #f4a6c8,0 8px 20px rgba(0,0,0,.15);transition:transform .3s}
+.hero img:hover{transform:scale(1.06) rotate(3deg)}
+.hero-text{flex:1;min-width:260px}
+.hello{font-family:Arial,sans-serif;letter-spacing:4px;text-transform:uppercase;font-size:.8rem;color:#5a9fd4}
+.hero h2{border:none;margin:6px 0;font-size:2rem;color:#8e3a66}
+.role{display:inline-block;margin:6px 0 12px;padding:5px 16px;background:linear-gradient(135deg,#ffd6e6,#cfe8ff);color:#6b2748;border-radius:20px;font-family:Arial,sans-serif;font-size:.88rem}
+.hero p{color:#4a2036}
+.btn{display:inline-block;margin:6px 8px 0 0;padding:10px 26px;background:#c2578a;color:#fff;text-decoration:none;border-radius:25px;font-family:Arial,sans-serif;transition:transform .25s,background .25s}
+.btn:hover{transform:scale(1.07);background:#8e3a66}
+.btn.alt{background:#5a9fd4}
+.btn.alt:hover{background:#3d7fb5}
+
+/* kad objektif */
+.objective{margin:24px 0;background:rgba(255,255,255,.75);border-left:6px solid #f06fa5;border-radius:14px;padding:20px 26px;box-shadow:0 4px 14px rgba(90,159,212,.2);animation:rise 1.1s ease both}
+.objective h3{margin:0 0 6px;color:#c2578a}
+
+/* kad pintasan */
+.section-title{text-align:center;color:#8e3a66;margin:30px 0 16px;font-size:1.5rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.card{display:block;text-decoration:none;background:rgba(255,255,255,.8);border-radius:16px;padding:22px 18px;text-align:center;
+box-shadow:0 4px 14px rgba(194,87,138,.18);border-top:5px solid #f4a6c8;transition:transform .25s,box-shadow .25s;animation:rise 1.3s ease both}
+.card:nth-child(even){border-top-color:#9fd0f7}
+.card:hover{transform:translateY(-8px) scale(1.04);box-shadow:0 12px 26px rgba(194,87,138,.3)}
+.card .icon{font-size:2rem}
+.card h4{color:#8e3a66;margin:8px 0 4px;font-size:1.1rem}
+.card p{color:#5b4a56;font-size:.9rem;margin:0}
+
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</head>
+<body>
+<header>
+<h1>Shazwanie binti Mohd Tajudin</h1>
+<p>Diploma in Information Management | UiTM Kampus Segamat</p>
+</header>
+<nav>
+<a href="index.html" class="active">Home</a>
+<a href="biodata.html">Biodata</a>
+<a href="experience.html">Experience</a>
+<a href="education.html">Education</a>
+<a href="family.html">Family</a>
+<a href="gallery.html">Gallery</a>
+<a href="favourites.html">Favourites</a>
+<a href="contact.html">Contact</a>
+</nav>
+<main>
+
+<section class="hero">
+<img src="images/profile.png" alt="Profile photo of Shazwanie binti Mohd Tajudin">
+<div class="hero-text">
+<p class="hello">Welcome to my website</p>
+<h2>Hi, I'm Shazwanie!</h2>
+<span class="role">Information Management Student</span>
+<p>I am a final-year student pursuing a Diploma in Information Management at Universiti Teknologi MARA (UiTM) Kampus Segamat. This website presents my background, experience, education and interests in a professional portfolio format.</p>
+<a class="btn" href="biodata.html">About Me</a>
+<a class="btn alt" href="contact.html">Contact Me</a>
+<a class="btn" href="documents/Resume_Shazwanie.pdf" download>&#11015; Download Resume</a>
+</div>
+</section>
+
+<section class="objective">
+<h3>Career Objective</h3>
+<p>To build a successful career in Information Management where I can apply my skills, keep learning and contribute meaningfully to the organisation.</p>
+</section>
+
+<h2 class="section-title">Explore My Website</h2>
+<div class="cards">
+<a class="card" href="biodata.html"><div class="icon">&#128100;</div><h4>Biodata</h4><p>My personal details, skills and hobbies</p></a>
+<a class="card" href="experience.html"><div class="icon">&#128188;</div><h4>Experience</h4><p>Internship and activities</p></a>
+<a class="card" href="education.html"><div class="icon">&#127891;</div><h4>Education</h4><p>My academic journey</p></a>
+<a class="card" href="family.html"><div class="icon">&#127968;</div><h4>Family</h4><p>The people who support me</p></a>
+<a class="card" href="gallery.html"><div class="icon">&#128247;</div><h4>Gallery</h4><p>Moments I treasure</p></a>
+<a class="card" href="contact.html"><div class="icon">&#9993;</div><h4>Contact</h4><p>Let's get in touch</p></a>
+</div>
+
+</main>
+<footer>
+<hr><br>
+<p><strong>Statement of Responsibility:</strong> This website is designed, developed and owned by Shazwanie binti Mohd Tajudin (Matric No: 2024250182) as an assignment for IMD318. All content is original unless stated otherwise.</p>
+<p>&copy; 2026 Shazwanie binti Mohd Tajudin. All rights reserved. | Last updated: 9 November 2026</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Shazwanie binti Mohd Tajudin">
+<meta name="description" content="Family of Shazwanie binti Mohd Tajudin">
+<title>Family | Shazwanie binti Mohd Tajudin</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/theme.css">
+<style>
+/* hati terapung */
+.hearts{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.hearts span{position:absolute;bottom:-40px;color:#f48fb1;opacity:0;animation:floatup linear infinite}
+.hearts span:nth-child(1){left:6%;font-size:22px;animation-duration:12s}
+.hearts span:nth-child(2){left:20%;font-size:34px;animation-duration:16s;animation-delay:3s;color:#8ec5f5}
+.hearts span:nth-child(3){left:38%;font-size:18px;animation-duration:10s;animation-delay:6s}
+.hearts span:nth-child(4){left:60%;font-size:30px;animation-duration:15s;animation-delay:1s;color:#8ec5f5}
+.hearts span:nth-child(5){left:78%;font-size:24px;animation-duration:13s;animation-delay:4s}
+.hearts span:nth-child(6){left:92%;font-size:38px;animation-duration:18s;animation-delay:8s;color:#8ec5f5}
+@keyframes floatup{0%{transform:translateY(0) rotate(-10deg);opacity:0}15%{opacity:.7}100%{transform:translateY(-110vh) rotate(15deg);opacity:0}}
+header,nav,main,footer{position:relative}
+nav{z-index:1000}
+main,footer{z-index:1}
+
+.intro{text-align:center;font-style:italic;color:#6b4a63;max-width:620px;margin:0 auto 24px}
+
+/* polaroid */
+.polaroid{width:min(360px,90%);margin:10px auto 36px;background:#fff;padding:14px 14px 18px;border-radius:6px;
+box-shadow:0 10px 26px rgba(194,87,138,.35);transform:rotate(-3deg);transition:transform .4s ease;position:relative;animation:pop .9s ease both}
+.polaroid:hover{transform:rotate(0) scale(1.04)}
+.polaroid::before{content:"";position:absolute;top:-14px;left:50%;width:90px;height:26px;transform:translateX(-50%) rotate(3deg);
+background:linear-gradient(135deg,rgba(244,143,177,.7),rgba(142,197,245,.7))}
+.polaroid img{width:100%;display:block;border-radius:3px}
+.polaroid p{margin:12px 0 0;text-align:center;font-style:italic;color:#8e3a66}
+
+/* family tree */
+.tree{text-align:center}
+.parents{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px}
+.love{font-size:2.4rem;color:#f06fa5;animation:beat 1.4s ease-in-out infinite}
+@keyframes beat{0%,100%{transform:scale(1)}30%{transform:scale(1.3)}60%{transform:scale(1.05)}}
+.stem{width:4px;height:36px;margin:0 auto;background:linear-gradient(#f06fa5,#7fbcf0);border-radius:2px}
+.children{display:flex;position:relative;padding-top:30px;gap:0}
+.children::before{content:"";position:absolute;top:0;left:16.6%;right:16.6%;height:4px;background:linear-gradient(90deg,#f06fa5,#7fbcf0);border-radius:2px}
+.child{flex:1;padding:0 8px;position:relative}
+.child::before{content:"";position:absolute;top:-30px;left:50%;width:4px;height:30px;transform:translateX(-50%);background:#7fbcf0;border-radius:2px}
+
+.member{background:linear-gradient(135deg,#ffe3ef,#e3f2ff);border-radius:20px;padding:20px 16px;min-width:200px;
+box-shadow:0 5px 18px rgba(194,87,138,.25);transition:transform .3s ease,box-shadow .3s ease;animation:pop .9s ease both}
+.member:hover{transform:translateY(-8px) scale(1.04);box-shadow:0 14px 28px rgba(194,87,138,.4)}
+.avatar{width:74px;height:74px;margin:0 auto 10px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+background:linear-gradient(135deg,#f48fb1,#8ec5f5);color:#fff;font-size:2rem;font-weight:bold;border:4px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.15)}
+.member h3{margin:4px 0;font-size:1.02rem;color:#8e3a66}
+.role{display:inline-block;padding:3px 14px;background:#fff;color:#c2578a;border-radius:20px;font-family:Arial,sans-serif;font-size:.8rem;font-weight:bold}
+.member p{margin:10px 0 0;font-size:.92rem;font-style:italic;color:#4a2036}
+@keyframes pop{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+
+.thanks{text-align:center;margin-top:34px;padding:18px;border-radius:16px;background:linear-gradient(135deg,#ffe3ef,#e3f2ff);color:#8e3a66;font-style:italic}
+
+@media(max-width:700px){
+.children{flex-direction:column;padding-top:0;gap:16px}
+.children::before,.child::before{display:none}
+.stem{height:24px}
+.member{min-width:0}
+}
+</style>
+</head>
+<body>
+<div class="hearts"><span>&hearts;</span><span>&hearts;</span><span>&hearts;</span><span>&hearts;</span><span>&hearts;</span><span>&hearts;</span></div>
+<header>
+<h1>Shazwanie binti Mohd Tajudin</h1>
+<p>Diploma in Information Management | UiTM Kampus Segamat</p>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="biodata.html">Biodata</a>
+<a href="experience.html">Experience</a>
+<a href="education.html">Education</a>
+<a href="family.html" class="active">Family</a>
+<a href="gallery.html">Gallery</a>
+<a href="favourites.html">Favourites</a>
+<a href="contact.html">Contact</a>
+</nav>
+<main>
+<h2>Family</h2>
+<p class="intro">My family has always been my greatest source of support and motivation. Meet the people who shaped who I am today.</p>
+
+<div class="polaroid">
+<img src="images/family.jpeg" alt="Family photo of Shazwanie and her family">
+<p>Home is wherever they are &hearts;</p>
+</div>
+
+<div class="tree">
+<div class="parents">
+<div class="member">
+<div class="avatar">T</div>
+<h3>Mohd Tajudin bin Moftar</h3>
+<span class="role">Father</span>
+<p>The pillar of strength in our family</p>
+</div>
+<div class="love">&hearts;</div>
+<div class="member">
+<div class="avatar">R</div>
+<h3>Rahimah binti Abdul</h3>
+<span class="role">Mother</span>
+<p>My source of love, prayers and motivation</p>
+</div>
+</div>
+
+<div class="stem"></div>
+
+<div class="children">
+<div class="child"><div class="member">
+<div class="avatar">N</div>
+<h3>Nurshakilla binti Mohd Tajudin</h3>
+<span class="role">Eldest Sister</span>
+<p>The strict one in the family</p>
+</div></div>
+<div class="child"><div class="member">
+<div class="avatar">K</div>
+<h3>Khalmaherra binti Mohd Tajudin</h3>
+<span class="role">Second Sister</span>
+<p>The calm one in the family</p>
+</div></div>
+<div class="child"><div class="member">
+<div class="avatar">S</div>
+<h3>Shazwanie binti Mohd Tajudin</h3>
+<span class="role">Me</span>
+<p>The one who built this website</p>
+</div></div>
+</div>
+</div>
+
+<p class="thanks">Thank you for loving me, supporting me and believing in me, always. &hearts;</p>
+</main>
+<footer>
+<hr><br>
+<p><strong>Statement of Responsibility:</strong> This website is designed, developed and owned by Shazwanie binti Mohd Tajudin (Matric No: 2024250182) as an assignment for IMD318. All content is original unless stated otherwise.</p>
+<p>&copy; 2026 Shazwanie binti Mohd Tajudin. All rights reserved. | Last updated: 9 November 2026</p>
+</footer>
+</body>
+</html>

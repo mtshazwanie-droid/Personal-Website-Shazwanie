@@ -1,0 +1,81 @@
+/* Personal Website - Main Stylesheet */
+:root{--main:#1f3a5f;--accent:#2e86c1;--bg:#f4f6f9;--text:#2c3e50;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Georgia,"Times New Roman",serif;background:var(--bg);color:var(--text);line-height:1.7}
+header{background:var(--main);color:#fff;text-align:center;padding:28px 16px}
+header h1{font-size:2rem;letter-spacing:1px}
+header p{opacity:.85;font-style:italic}
+nav{background:#16294a;text-align:center;position:sticky;top:0;z-index:1000}
+nav a{display:inline-block;color:#fff;text-decoration:none;padding:14px 18px;font-family:Arial,sans-serif;font-size:.95rem}
+nav a:hover,nav a.active{background:var(--accent)}
+main{max-width:900px;margin:30px auto;background:#fff;padding:30px 36px;border-radius:6px;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+h2{color:var(--main);border-bottom:3px solid var(--accent);padding-bottom:6px;margin-bottom:18px}
+h3{color:var(--accent);margin:18px 0 6px}
+p{margin-bottom:12px}
+ul{margin:0 0 12px 24px}
+table{width:100%;border-collapse:collapse;margin:12px 0}
+th,td{border:1px solid #ccd;padding:10px;text-align:left}
+th{background:var(--main);color:#fff}
+tr:nth-child(even){background:#eef3f8}
+.profile{width:180px;height:180px;object-fit:cover;border-radius:50%;border:4px solid var(--accent);display:block;margin:0 auto 18px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.gallery figure{background:#eef3f8;border-radius:6px;overflow:hidden}
+.gallery img{width:100%;height:180px;object-fit:cover;display:block}
+.gallery figcaption{padding:8px;text-align:center;font-size:.9rem}
+form label{display:block;margin-top:12px;font-weight:bold}
+input,textarea{width:100%;padding:9px;border:1px solid #aab;border-radius:4px;font-family:inherit}
+button{margin-top:14px;padding:10px 24px;background:var(--accent);color:#fff;border:0;border-radius:4px;cursor:pointer}
+button:hover{background:var(--main)}
+footer{text-align:center;padding:20px;font-size:.85rem;color:#555;font-family:Arial,sans-serif}
+@media(max-width:600px){main{margin:12px;padding:20px}nav a{padding:10px}}
+
+/* ===== HEADER BERGERAK + MENU KACA (glass) - dipakai semua page ===== */
+body header{background:linear-gradient(120deg,#f48fb1,#c9a6e8,#8ec5f5,#f9b8dc,#f48fb1);background-size:300% 300%;animation:hdrflow 14s ease infinite}
+@keyframes hdrflow{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+
+/* nama: kilauan bergerak + terapung (loop) */
+body header h1{display:inline-block;font-size:2.2rem;letter-spacing:2px;color:transparent;
+background:linear-gradient(100deg,#fff 0%,#fff 38%,#ffd1e8 46%,#c9e7ff 54%,#fff 62%,#fff 100%);background-size:250% 100%;
+-webkit-background-clip:text;background-clip:text;filter:drop-shadow(0 2px 6px rgba(142,58,102,.4));
+animation:shine 4s linear infinite,floaty 4s ease-in-out infinite}
+@keyframes shine{0%{background-position:0% 0}100%{background-position:100% 0}}
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+body header p{animation:softpulse 4s ease-in-out infinite}
+@keyframes softpulse{0%,100%{opacity:.75}50%{opacity:1}}
+
+/* menu glass button */
+body nav{background:linear-gradient(90deg,#f48fb1,#c9a6e8,#8ec5f5);padding:6px 10px;position:sticky;top:0;z-index:1000}
+body nav a{position:relative;overflow:hidden;display:inline-block;margin:5px 4px;padding:10px 22px;border-radius:30px;
+color:#fff;font-weight:bold;font-size:.92rem;text-shadow:0 1px 3px rgba(0,0,0,.25);
+background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.6);
+-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);
+box-shadow:0 4px 14px rgba(90,60,120,.18),inset 0 1px 0 rgba(255,255,255,.7);
+transition:transform .25s ease,background .25s ease,box-shadow .25s ease}
+body nav a::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;
+background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg);transition:left .6s ease}
+body nav a:hover::after{left:130%}
+body nav a:hover{transform:translateY(-3px) scale(1.06);background:rgba(255,255,255,.38);box-shadow:0 8px 20px rgba(90,60,120,.28),inset 0 1px 0 rgba(255,255,255,.9)}
+body nav a.active,body nav a.active:hover{background:rgba(255,255,255,.62);color:#8e3a66;text-shadow:none;box-shadow:0 0 18px rgba(255,255,255,.85),inset 0 1px 0 #fff}
+
+@media(max-width:600px){body nav a{padding:8px 14px;margin:3px 2px;font-size:.82rem}body header h1{font-size:1.6rem}}
+@media(prefers-reduced-motion:reduce){body header,body header h1,body header p{animation:none}}
+/* ===== CURSOR HATI ===== */
+body{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 24 24'%3E%3Cpath fill='%23f06fa5' stroke='white' stroke-width='1.2' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E") 16 16,auto}
+a,button,label,.flip,.item,.card{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 24 24'%3E%3Cpath fill='%235a9fd4' stroke='white' stroke-width='1.2' d='M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z'/%3E%3C/svg%3E") 16 16,pointer}
+/* ===== HIASAN TAMBAHAN ===== */
+html{scroll-behavior:smooth}
+::selection{background:#f9b8dc;color:#4a2036}
+
+/* scrollbar */
+::-webkit-scrollbar{width:12px}
+::-webkit-scrollbar-track{background:#ffe3ef}
+::-webkit-scrollbar-thumb{background:linear-gradient(#f06fa5,#5a9fd4);border-radius:10px;border:2px solid #ffe3ef}
+html{scrollbar-color:#f06fa5 #ffe3ef}
+
+/* garisan progress bila scroll */
+@supports (animation-timeline:scroll()){
+body::before{content:"";position:fixed;top:0;left:0;width:100%;height:5px;z-index:3000;
+background:linear-gradient(90deg,#f06fa5,#c9a6e8,#5a9fd4);transform-origin:0 50%;transform:scaleX(0);
+animation:scrollbar-grow 1s linear both;animation-timeline:scroll(root)}
+@keyframes scrollbar-grow{to{transform:scaleX(1)}}
+}

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Shazwanie binti Mohd Tajudin">
+<meta name="description" content="Education background of Shazwanie binti Mohd Tajudin">
+<title>Education | Shazwanie binti Mohd Tajudin</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/theme.css">
+<style>
+/* Susun atur timeline */
+.intro{text-align:center;color:#6b4a63;margin-bottom:10px}
+.timeline{position:relative;max-width:860px;margin:30px auto 10px}
+.timeline::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:4px;border-radius:2px;
+background:linear-gradient(#f06fa5,#7fbcf0);transform:translateX(-50%)}
+.entry{position:relative;width:50%;padding:0 38px 30px;opacity:0;animation:pop .8s ease forwards}
+.entry:nth-child(1){animation-delay:.2s}
+.entry:nth-child(2){animation-delay:.6s}
+.entry:nth-child(3){animation-delay:1s}
+.entry.left{left:0;text-align:right}
+.entry.right{left:50%;text-align:left}
+@keyframes pop{from{opacity:0;transform:translateY(30px)}to{opacity:1;transform:translateY(0)}}
+
+.dot{position:absolute;top:20px;width:22px;height:22px;border-radius:50%;background:#fff;border:5px solid #f06fa5;box-shadow:0 0 0 5px rgba(240,111,165,.2)}
+.entry:nth-child(even) .dot{border-color:#5a9fd4;box-shadow:0 0 0 5px rgba(90,159,212,.2)}
+.left .dot{right:-11px}
+.right .dot{left:-11px}
+
+.tcard{background:linear-gradient(135deg,#ffe3ef,#e3f2ff);border-radius:16px;padding:18px 22px;
+box-shadow:0 4px 16px rgba(194,87,138,.22);transition:transform .25s ease,box-shadow .25s ease}
+.tcard:hover{transform:translateY(-6px) scale(1.03);box-shadow:0 12px 26px rgba(194,87,138,.35)}
+.year{display:inline-block;padding:3px 14px;border-radius:20px;background:linear-gradient(135deg,#f48fb1,#8ec5f5);color:#fff;font-family:Arial,sans-serif;font-size:.82rem;letter-spacing:.5px}
+.tcard h3{margin:10px 0 2px;font-size:1.1rem;color:#8e3a66}
+.qual{margin:0 0 8px;color:#4a2036}
+.result{display:inline-block;padding:4px 14px;background:#fff;color:#c2578a;border-radius:20px;font-family:Arial,sans-serif;font-size:.85rem;font-weight:bold}
+
+/* pencapaian */
+.tags{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:10px 0}
+.tags span{background:#fde1ee;color:#8e3a66;border:1px solid #f4a6c8;padding:7px 16px;border-radius:25px;font-family:Arial,sans-serif;font-size:.92rem;transition:transform .25s}
+.tags span:hover{transform:scale(1.1)}
+
+/* telefon */
+@media(max-width:700px){
+.timeline::before{left:18px}
+.entry{width:100%;padding:0 0 26px 52px}
+.entry.left,.entry.right{left:0;text-align:left}
+.left .dot,.right .dot{left:7px;right:auto}
+}
+</style>
+</head>
+<body>
+<header>
+<h1>Shazwanie binti Mohd Tajudin</h1>
+<p>Diploma in Information Management | UiTM Kampus Segamat</p>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="biodata.html">Biodata</a>
+<a href="experience.html">Experience</a>
+<a href="education.html" class="active">Education</a>
+<a href="family.html">Family</a>
+<a href="gallery.html">Gallery</a>
+<a href="favourites.html">Favourites</a>
+<a href="contact.html">Contact</a>
+</nav>
+<main>
+<h2>Education</h2>
+<p class="intro">My academic journey so far, from the latest to the earliest.</p>
+
+<div class="timeline">
+
+<div class="entry left">
+<div class="dot"></div>
+<div class="tcard">
+<span class="year">2024 - Present</span>
+<h3>Universiti Teknologi MARA (UiTM) Kampus Segamat</h3>
+<p class="qual">Diploma in Information Management</p>
+<span class="result">CGPA: 3.63</span>
+</div>
+</div>
+
+<div class="entry right">
+<div class="dot"></div>
+<div class="tcard">
+<span class="year">2019 - 2023</span>
+<h3>SMK Medini</h3>
+<p class="qual">Sijil Pelajaran Malaysia (SPM)</p>
+<span class="result">4A 3B</span>
+</div>
+</div>
+
+<div class="entry left">
+<div class="dot"></div>
+<div class="tcard">
+<span class="year">2013 - 2018</span>
+<h3>SK Sikijang</h3>
+<p class="qual">Primary Education</p>
+</div>
+</div>
+
+</div>
+<h3 style="text-align:center">Achievements &amp; Awards</h3>
+<div class="tags">
+<span>Appointed as assistant class monitor for 2 years</span>
+<span>Awarded the NILAM Icon title twice </span>
+</div>
+</main>
+<footer>
+<hr><br>
+<p><strong>Statement of Responsibility:</strong> This website is designed, developed and owned by Shazwanie binti Mohd Tajudin (Matric No: 2024250182) as an assignment for IMD318. All content is original unless stated otherwise.</p>
+<p>&copy; 2026 Shazwanie binti Mohd Tajudin. All rights reserved. | Last updated: 9 November 2026</p>
+</footer>
+</body>
+</html>

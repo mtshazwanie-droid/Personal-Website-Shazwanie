@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Shazwanie binti Mohd Tajudin">
+<meta name="description" content="Favourites and fun facts about Shazwanie binti Mohd Tajudin">
+<title>Favourites | Shazwanie binti Mohd Tajudin</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/theme.css">
+<style>
+.lead{text-align:center;font-style:italic;color:#6b4a63;margin-bottom:26px}
+.sub{text-align:center;color:#8e3a66;margin:34px 0 16px;font-size:1.4rem}
+
+/* kad pusing */
+.fav-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px}
+.flip{perspective:1000px;height:210px;outline:none;animation:pop .8s ease both}
+.flip:nth-child(2){animation-delay:.1s}.flip:nth-child(3){animation-delay:.2s}
+.flip:nth-child(4){animation-delay:.3s}.flip:nth-child(5){animation-delay:.4s}.flip:nth-child(6){animation-delay:.5s}
+.flip-inner{position:relative;width:100%;height:100%;transition:transform .7s ease;transform-style:preserve-3d}
+.flip:hover .flip-inner,.flip:focus .flip-inner{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:20px;
+display:flex;flex-direction:column;align-items:center;justify-content:center;padding:18px;text-align:center;
+box-shadow:0 6px 18px rgba(194,87,138,.28)}
+.front{background:linear-gradient(135deg,#f48fb1,#c9a6e8);color:#fff}
+.flip:nth-child(even) .front{background:linear-gradient(135deg,#8ec5f5,#c9a6e8)}
+.front .icon{font-size:3rem;animation:bob 2.6s ease-in-out infinite}
+.front h3{color:#fff;margin:8px 0 2px;font-size:1.2rem;text-shadow:0 1px 4px rgba(0,0,0,.2)}
+.front small{font-family:Arial,sans-serif;opacity:.95}
+.back{transform:rotateY(180deg);background:linear-gradient(135deg,#fff,#ffe3ef,#e3f2ff);color:#4a2036}
+.back strong{color:#8e3a66;font-size:1.15rem;margin-bottom:6px}
+.back span{font-size:.95rem;font-style:italic}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-7px)}}
+@keyframes pop{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:translateY(0)}}
+
+/* fun facts */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.fact{display:flex;align-items:center;gap:14px;background:linear-gradient(135deg,#ffe3ef,#e3f2ff);border-radius:16px;padding:16px 18px;
+box-shadow:0 4px 14px rgba(194,87,138,.2);transition:transform .25s,box-shadow .25s}
+.fact:hover{transform:translateY(-6px) scale(1.04);box-shadow:0 12px 24px rgba(194,87,138,.35)}
+.fact .ic{flex:none;width:50px;height:50px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-size:1.5rem;box-shadow:0 3px 8px rgba(0,0,0,.12)}
+.fact p{margin:0;color:#4a2036}
+</style>
+</head>
+<body>
+<header>
+<h1>Shazwanie binti Mohd Tajudin</h1>
+<p>Diploma in Information Management | UiTM Kampus Segamat</p>
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="biodata.html">Biodata</a>
+<a href="experience.html">Experience</a>
+<a href="education.html">Education</a>
+<a href="family.html">Family</a>
+<a href="gallery.html">Gallery</a>
+<a href="favourites.html" class="active">Favourites</a>
+<a href="contact.html">Contact</a>
+</nav>
+<main>
+<h2>My Favourites</h2>
+<p class="lead">A little peek into the things I love. Hover over (or tap) a card to find out!</p>
+
+<div class="fav-grid">
+
+<div class="flip" tabindex="0"><div class="flip-inner">
+<div class="face front"><div class="icon">&#127925;</div><h3>Favourite Song</h3><small>Hover to reveal</small></div>
+<div class="face back"><strong>Lure</strong><span>I.M</span></div>
+</div></div>
+
+<div class="flip" tabindex="0"><div class="flip-inner">
+<div class="face front"><div class="icon">&#127912;</div><h3>Favourite Hobby</h3><small>Hover to reveal</small></div>
+<div class="face back"><strong>Drawing</strong><span>Sketching is my way to relax</span></div>
+</div></div>
+
+<div class="flip" tabindex="0"><div class="flip-inner">
+<div class="face front"><div class="icon">&#127836;</div><h3>Favourite Food</h3><small>Hover to reveal</small></div>
+<div class="face back"><strong>Tom Yum Seafood</strong><span>I loooveee seafood!</span></div>
+</div></div>
+
+<div class="flip" tabindex="0"><div class="flip-inner">
+<div class="face front"><div class="icon">&#127752;</div><h3>Favourite Colour</h3><small>Hover to reveal</small></div>
+<div class="face back"><strong>Pink and Purple</strong><span>Its remind me of Mymelody and Kuromi <3.</span></div>
+</div></div>
+
+<div class="flip" tabindex="0"><div class="flip-inner">
+<div class="face front"><div class="icon">&#127965;</div><h3>Favourite Place</h3><small>Hover to reveal</small></div>
+<div class="face back"><strong>Somewhere green and breezy</strong><span>It's makes me feel nostalgic :)</span></div>
+</div></div>
+
+<div class="flip" tabindex="0"><div class="flip-inner">
+<div class="face front"><div class="icon">&#128172;</div><h3>Favourite Quote</h3><small>Hover to reveal</small></div>
+<div class="face back"><strong>"Withered flower is still a flower."</strong><span>I heard it from Im Changkyun!</span></div>
+</div></div>
+
+</div>
+
+<h2 class="sub">Fun Facts About Me</h2>
+<div class="facts">
+<div class="fact"><span class="ic">&#128205;</span><p>Born and raised in Johor Bahru, Johor.</p></div>
+<div class="fact"><span class="ic">&#127891;</span><p>Final-year Diploma in Information Management student.</p></div>
+<div class="fact"><span class="ic">&#128187;</span><p>Built this whole website with Bismillah and a text editor!</p></div>
+</div>
+</main>
+<footer>
+<hr><br>
+<p><strong>Statement of Responsibility:</strong> This website is designed, developed and owned by Shazwanie binti Mohd Tajudin (Matric No: 2024250182) as an assignment for IMD318. All content is original unless stated otherwise.</p>
+<p>&copy; 2026 Shazwanie binti Mohd Tajudin. All rights reserved. | Last updated: 9 November 2026</p>
+</footer>
+</body>
+</html>

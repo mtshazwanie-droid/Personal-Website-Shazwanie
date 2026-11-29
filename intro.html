@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Shazwanie binti Mohd Tajudin">
+<title>Welcome | Shazwanie binti Mohd Tajudin</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{min-height:100vh;overflow:hidden;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;
+background:linear-gradient(135deg,#ffe3ec,#ffc9dd,#f7bfe0,#e9c9f7,#ffe3ec);background-size:400% 400%;animation:bg 16s ease infinite;
+color:#6b2748;font-family:Georgia,"Times New Roman",serif;padding:20px;position:relative}
+@keyframes bg{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+
+/* gelembung terapung */
+.bubble{position:absolute;bottom:-120px;border-radius:50%;background:rgba(255,255,255,.45);border:2px solid rgba(255,255,255,.7);
+animation:rise linear infinite}
+.b1{left:8%;width:50px;height:50px;animation-duration:11s}
+.b2{left:22%;width:90px;height:90px;animation-duration:16s;animation-delay:2s}
+.b3{left:38%;width:30px;height:30px;animation-duration:9s;animation-delay:4s}
+.b4{left:55%;width:70px;height:70px;animation-duration:14s;animation-delay:1s}
+.b5{left:70%;width:40px;height:40px;animation-duration:10s;animation-delay:3s}
+.b6{left:84%;width:100px;height:100px;animation-duration:18s;animation-delay:5s}
+.b7{left:93%;width:35px;height:35px;animation-duration:12s;animation-delay:6s}
+@keyframes rise{0%{transform:translateY(0) scale(.8);opacity:0}15%{opacity:1}100%{transform:translateY(-115vh) scale(1.2);opacity:0}}
+
+.content{position:relative;z-index:2}
+
+.hi{font-family:Arial,sans-serif;letter-spacing:6px;text-transform:uppercase;font-size:.9rem;opacity:0;animation:fade 1s ease .3s forwards}
+
+/* huruf jatuh dan melantun */
+.name{font-size:clamp(2.6rem,12vw,6rem);font-weight:bold;margin:10px 0 0;line-height:1.1}
+.name span{display:inline-block;opacity:0;transform:translateY(-120px) rotate(-25deg);
+animation:drop .9s cubic-bezier(.34,1.56,.64,1) forwards}
+@keyframes drop{to{opacity:1;transform:translateY(0) rotate(0)}}
+
+.fullname{font-style:italic;font-size:1.3rem;margin-top:4px;opacity:0;animation:fade 1s ease 2.2s forwards}
+
+/* jawatan bertukar-tukar */
+.roles{position:relative;height:2rem;margin:22px 0;font-family:Arial,sans-serif;font-size:1.15rem;letter-spacing:1px}
+.roles span{position:absolute;left:0;right:0;opacity:0;animation:role 12s infinite}
+.roles span:nth-child(1){animation-delay:3s}
+.roles span:nth-child(2){animation-delay:6s}
+.roles span:nth-child(3){animation-delay:9s}
+.roles span:nth-child(4){animation-delay:12s}
+@keyframes role{0%{opacity:0;transform:translateY(14px)}4%,22%{opacity:1;transform:translateY(0)}27%,100%{opacity:0;transform:translateY(-14px)}}
+
+.enter{display:inline-block;margin-top:6px;padding:13px 38px;background:#c2578a;color:#fff;text-decoration:none;
+font-family:Arial,sans-serif;border-radius:30px;opacity:0;animation:fade 1s ease 3s forwards,glow 2s ease-in-out 4s infinite;transition:transform .3s}
+.enter:hover{transform:scale(1.08)}
+@keyframes glow{0%,100%{box-shadow:0 0 0 0 rgba(194,87,138,.5)}50%{box-shadow:0 0 0 14px rgba(194,87,138,0)}}
+
+@keyframes fade{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:translateY(0)}}
+footer{position:absolute;bottom:12px;left:0;right:0;z-index:2;font-family:Arial,sans-serif;font-size:.75rem;opacity:.85;padding:0 10px}
+</style>
+</head>
+<body>
+
+<div class="bubble b1"></div><div class="bubble b2"></div><div class="bubble b3"></div><div class="bubble b4"></div>
+<div class="bubble b5"></div><div class="bubble b6"></div><div class="bubble b7"></div>
+
+<div class="content">
+<p class="hi">Hi, I'm</p>
+<h1 class="name">
+<span style="animation-delay:.6s">S</span><span style="animation-delay:.75s">h</span><span style="animation-delay:.9s">a</span><span style="animation-delay:1.05s">z</span><span style="animation-delay:1.2s">w</span><span style="animation-delay:1.35s">a</span><span style="animation-delay:1.5s">n</span><span style="animation-delay:1.65s">i</span><span style="animation-delay:1.8s">e</span>
+</h1>
+<p class="fullname">binti Mohd Tajudin</p>
+
+<div class="roles">
+<span>Information Management Student</span>
+<span>Sketch Artist</span>
+<span>Music Lover</span>
+<span>Video Editor</span>
+</div>
+
+<a class="enter" href="index.html">Enter My World</a>
+</div>
+
+<footer>
+Statement of Responsibility: This website is designed, developed and owned by Shazwanie binti Mohd Tajudin (Matric No: 2024250182) as an assignment for IMD318. &copy; 2026
+</footer>
+
+</body>
+</html>

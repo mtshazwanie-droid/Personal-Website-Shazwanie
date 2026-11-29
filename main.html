@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="author" content="Shazwanie binti Mohd Tajudin">
+<meta name="description" content="Personal website of Shazwanie binti Mohd Tajudin with background music">
+<title>Personal Website | Shazwanie binti Mohd Tajudin</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;overflow:hidden;font-family:Arial,sans-serif}
+
+/* Website dipaparkan di sini */
+#site{position:fixed;top:0;left:0;width:100%;height:calc(100% - 80px);border:0;background:#fff}
+
+/* Bar muzik tetap di bawah */
+#player{position:fixed;bottom:0;left:0;right:0;height:80px;display:flex;align-items:center;gap:16px;padding:8px 18px;
+background:linear-gradient(90deg,#f48fb1,#c9a6e8,#8ec5f5);box-shadow:0 -4px 16px rgba(194,87,138,.35)}
+#player .label{flex:none;color:#fff;font-weight:bold;font-size:.9rem;line-height:1.3;text-shadow:0 1px 3px rgba(0,0,0,.25)}
+#player .label small{display:block;font-weight:normal;font-size:.75rem}
+#player .note{display:inline-block;font-size:1.5rem;animation:bounce 1.2s ease-in-out infinite}
+@keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+#player audio{flex:1;min-width:0;height:48px;border-radius:30px}
+
+@media(max-width:600px){#player .label{display:none}}
+</style>
+</head>
+<body>
+
+<!-- Website: semua page dibuka dalam bingkai ini -->
+<iframe id="site" name="site" src="intro.html" title="Personal website of Shazwanie binti Mohd Tajudin"></iframe>
+
+<!-- Pemain muzik: kekal bermain walaupun tukar page -->
+<div id="player">
+<div class="label"><span class="note">&#9835;</span> My Music<small>Someone's someone - Monsta X</small></div>
+<audio controls loop preload="metadata">
+<source src="audio/lagu.mp3" type="audio/mpeg">
+Your browser does not support the audio element.
+</audio>
+</div>
+
+</body>
+</html>

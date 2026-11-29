@@ -1,0 +1,20 @@
+/* Tema pink + baby blue (seragam dengan Home dan Biodata) */
+body{background:linear-gradient(135deg,#ffd9e8,#cfe8ff,#ffe0ef,#d6ecff,#ffd9e8);background-size:400% 400%;animation:softbg 15s ease infinite}
+@keyframes softbg{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+header{background:linear-gradient(135deg,#f48fb1,#8ec5f5)}
+nav{background:#c2578a}
+nav a:hover,nav a.active{background:#5a9fd4}
+main{background:rgba(255,255,255,.78);box-shadow:0 6px 22px rgba(194,87,138,.2)}
+h2{color:#8e3a66;border-bottom:3px solid #f06fa5}
+h3{color:#c2578a}
+footer{color:#6b4a63}
+a{color:#8e3a66}
+
+/* jadual gradient */
+table{border-collapse:separate;border-spacing:0;border-radius:14px;overflow:hidden;box-shadow:0 4px 16px rgba(194,87,138,.25)}
+th{background:linear-gradient(135deg,#f48fb1,#8ec5f5);color:#fff;border:none;padding:13px 14px;letter-spacing:.5px}
+td{border:none;border-bottom:1px solid #fff;padding:12px 14px;color:#4a2036;transition:background .25s ease}
+tr:nth-child(odd) td{background:linear-gradient(90deg,#ffe3ef,#e3f2ff)}
+tr:nth-child(even) td{background:linear-gradient(90deg,#e3f2ff,#ffe3ef)}
+tr:hover td{background:linear-gradient(90deg,#ffc2dc,#b9dcfa)}
+tr:last-child td{border-bottom:none}
